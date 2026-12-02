@@ -171,6 +171,8 @@ func linkReason(app, reason string) string {
 		return "Pocket Core has not seen this Pocket Move version yet; it re-registers within a minute of starting"
 	case "unknown_user":
 		return "Pocket Core doesn't know your email address"
+	case "needs_confirmation":
+		return "copying everything out of (or into) " + app + " needs an admin to confirm this run in Pocket Core (Links → Bulk export and import); it opens for an hour"
 	case "", "on":
 		return ""
 	}
